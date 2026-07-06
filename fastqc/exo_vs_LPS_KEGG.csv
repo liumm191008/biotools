@@ -1,0 +1,2 @@
+"ID","category","subcategory","Description","GeneRatio","BgRatio","RichFactor","FoldEnrichment","zScore","pvalue","p.adjust","qvalue","Count","Pathway_Link","Pathway_Link_Note","geneID"
+"mmu04810","Cellular Processes","Cell motility","Regulation of actin cytoskeleton","2/3","234/11168",0.00854700854700855,31.8176638176638,7.80939929496003,0.0012933718308799,0.0284541802793579,0.0149758843575568,2,"https://www.kegg.jp/kegg-bin/show_pathway?map=mmu04810&multi_query=mmu%3A77579+%23FF9999%2C%23000000%0D%0Ammu%3A14173+%23FF9999%2C%23000000","Highlighted KEGG URL","Myh10/Fgf2"
